@@ -1,0 +1,19 @@
+{
+  "agent_name": "TA Interpreter Agent",
+  "agent_id": "699d1e5efc9e98bebdc6a35c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ticker": "string",
+    "analysis_timestamp": "string",
+    "indicator_readings": "array<object>",
+    "confluence_score": "number",
+    "trend_direction": "string",
+    "key_levels": "object",
+    "pattern_detected": "string",
+    "volume_analysis": "string",
+    "overall_bias": "string",
+    "summary": "string"
+  }
+}

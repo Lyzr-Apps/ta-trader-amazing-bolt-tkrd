@@ -1,0 +1,48 @@
+{
+  "agent_name": "Signal Analysis Manager",
+  "agent_id": "699d1e959f6b8e08b5115480",
+  "description": "Coordinates TA interpretation and trade decision sub-agents, aggregates final trade recommendation for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ticker": "string",
+    "timestamp": "string",
+    "ta_summary": "string",
+    "confluence_score": "number",
+    "trend_direction": "string",
+    "trade_action": "string",
+    "entry_price": "string",
+    "stop_loss": "string",
+    "take_profit": "string",
+    "position_size": "string",
+    "risk_reward_ratio": "string",
+    "confidence_score": "number",
+    "reasoning": "string",
+    "indicator_details": "string",
+    "risk_warnings": [
+      "string"
+    ],
+    "recommendation_status": "string"
+  },
+  "example_response": {
+    "ticker": "sample string",
+    "timestamp": "sample string",
+    "ta_summary": "sample string",
+    "confluence_score": 0,
+    "trend_direction": "sample string",
+    "trade_action": "sample string",
+    "entry_price": "sample string",
+    "stop_loss": "sample string",
+    "take_profit": "sample string",
+    "position_size": "sample string",
+    "risk_reward_ratio": "sample string",
+    "confidence_score": 0,
+    "reasoning": "sample string",
+    "indicator_details": "sample string",
+    "risk_warnings": [
+      "sample string"
+    ],
+    "recommendation_status": "sample string"
+  }
+}

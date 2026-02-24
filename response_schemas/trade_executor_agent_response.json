@@ -1,0 +1,48 @@
+{
+  "agent_name": "Trade Executor Agent",
+  "agent_id": "699d1e95fc9e98bebdc6a35e",
+  "description": "Sends approved trade orders to broker API with exact parameters after user confirms the recommendation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "order_id": "string",
+    "status": "string",
+    "ticker": "string",
+    "direction": "string",
+    "order_type": "string",
+    "entry_price": "string",
+    "fill_price": "string",
+    "stop_loss": "string",
+    "take_profit": "string",
+    "position_size": "string",
+    "execution_timestamp": "string",
+    "broker_message": "string",
+    "commission": "string",
+    "total_value": "string"
+  },
+  "example_response": {
+    "order_id": "sample string",
+    "status": "sample string",
+    "ticker": "sample string",
+    "direction": "sample string",
+    "order_type": "sample string",
+    "entry_price": "sample string",
+    "fill_price": "sample string",
+    "stop_loss": "sample string",
+    "take_profit": "sample string",
+    "position_size": "sample string",
+    "execution_timestamp": "sample string",
+    "broker_message": "sample string",
+    "commission": "sample string",
+    "total_value": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

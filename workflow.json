@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Trading Signal Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "signal_manager",
+      "type": "Agent",
+      "label": "Signal Analysis Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699d1e959f6b8e08b5115480",
+      "agent_type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": ["699d1e5efc9e98bebdc6a35c", "699d1e724bf9703f8647d78a"]
+    },
+    {
+      "id": "ta_interpreter",
+      "type": "Agent",
+      "label": "TA Interpreter Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699d1e5efc9e98bebdc6a35c",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    {
+      "id": "trade_decision",
+      "type": "Agent",
+      "label": "Trade Decision Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699d1e724bf9703f8647d78a",
+      "agent_type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic"
+    },
+    {
+      "id": "trade_executor",
+      "type": "Agent",
+      "label": "Trade Executor Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699d1e95fc9e98bebdc6a35e",
+      "agent_type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Trade Result",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "signal_manager" },
+    { "source": "signal_manager", "target": "ta_interpreter" },
+    { "source": "signal_manager", "target": "trade_decision" },
+    { "source": "signal_manager", "target": "trade_executor" },
+    { "source": "trade_executor", "target": "output_node" }
+  ]
+}

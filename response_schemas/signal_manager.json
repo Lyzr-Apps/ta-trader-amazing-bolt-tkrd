@@ -1,0 +1,25 @@
+{
+  "agent_name": "Signal Analysis Manager",
+  "agent_id": "699d1e959f6b8e08b5115480",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ticker": "string",
+    "timestamp": "string",
+    "ta_summary": "string",
+    "confluence_score": "number",
+    "trend_direction": "string",
+    "trade_action": "string",
+    "entry_price": "string",
+    "stop_loss": "string",
+    "take_profit": "string",
+    "position_size": "string",
+    "risk_reward_ratio": "string",
+    "confidence_score": "number",
+    "reasoning": "string",
+    "indicator_details": "string",
+    "risk_warnings": "array<string>",
+    "recommendation_status": "string"
+  }
+}

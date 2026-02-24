@@ -1,0 +1,23 @@
+{
+  "agent_name": "Trade Executor Agent",
+  "agent_id": "699d1e95fc9e98bebdc6a35e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "order_id": "string",
+    "status": "string",
+    "ticker": "string",
+    "direction": "string",
+    "order_type": "string",
+    "entry_price": "string",
+    "fill_price": "string",
+    "stop_loss": "string",
+    "take_profit": "string",
+    "position_size": "string",
+    "execution_timestamp": "string",
+    "broker_message": "string",
+    "commission": "string",
+    "total_value": "string"
+  }
+}

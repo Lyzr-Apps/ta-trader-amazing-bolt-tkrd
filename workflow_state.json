@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "ta_interpreter": {
+      "agent_id": "699d1e5efc9e98bebdc6a35c",
+      "name": "TA Interpreter Agent",
+      "type": "sub-agent"
+    },
+    "trade_decision": {
+      "agent_id": "699d1e724bf9703f8647d78a",
+      "name": "Trade Decision Agent",
+      "type": "sub-agent"
+    },
+    "signal_manager": {
+      "agent_id": "699d1e959f6b8e08b5115480",
+      "name": "Signal Analysis Manager",
+      "type": "manager"
+    },
+    "trade_executor": {
+      "agent_id": "699d1e95fc9e98bebdc6a35e",
+      "name": "Trade Executor Agent",
+      "type": "independent"
+    }
+  }
+}

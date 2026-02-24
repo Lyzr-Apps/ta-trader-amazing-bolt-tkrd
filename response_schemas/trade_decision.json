@@ -1,0 +1,22 @@
+{
+  "agent_name": "Trade Decision Agent",
+  "agent_id": "699d1e724bf9703f8647d78a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "action": "string",
+    "ticker": "string",
+    "entry_price": "string",
+    "stop_loss": "string",
+    "take_profit": "string",
+    "position_size": "string",
+    "risk_reward_ratio": "string",
+    "confidence_score": "number",
+    "reasoning": "string",
+    "indicator_confluence": "string",
+    "risk_warnings": "array<string>",
+    "timeframe": "string",
+    "order_type": "string"
+  }
+}
